@@ -13,7 +13,7 @@ I am a Computer Engineering Diploma student at **Government Polytechnic, Masab T
 | **AI & Deep Learning** | Python, Machine Learning, Deep Learning, Google Colab |
 | **Programming Languages** | Python (Advanced), C, C++, Java |
 | **Web & Version Control** | HTML, CSS, JavaScript, Git, GitHub |
-| **Game & Interactive Dev** | Unity Engine (3D) | Unreal Engine |
+| **Game & Interactive Dev** | Unity Engine (3D), Unreal Engine |
 
 ---
 
